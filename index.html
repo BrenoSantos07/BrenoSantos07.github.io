@@ -144,6 +144,7 @@ p.todo-line{margin:16px 0 0}
 .pipe li:not(:last-child)::after{content:"→";position:absolute;right:-24px;top:50%;transform:translateY(-50%);color:var(--pen);font:600 18px var(--mono)}
 .pipe .n{font:600 11.5px var(--mono);color:var(--pen)}
 .pipe b{display:block;font-size:15px;margin-top:2px}
+.pipe .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:pre}
 .pipe small{display:block;color:var(--muted);font-size:13px;line-height:1.4}
 .pipe .b3{z-index:2;cursor:default}
 .pipe .b3 button{all:unset;display:block;cursor:default}
@@ -265,7 +266,7 @@ footer.page{text-align:center;font:12px var(--mono);color:var(--muted);padding-b
 <main class="wrap">
 
   <header class="sheet cover" id="ct0" data-ct="CT-00">
-    <div class="cover-top"><span class="lbl">Ficha de teste · Portfólio</span><span class="lbl">Rev. 09/2026 · 5 casos</span></div>
+    <div class="cover-top"><span class="lbl">Ficha de teste · Portfólio</span><span class="lbl">Rev. 12/2026 · 5 casos</span></div>
     <div class="cover-grid">
       <div>
         <h1>Breno Gabriel</h1>
@@ -298,15 +299,17 @@ footer.page{text-align:center;font:12px var(--mono);color:var(--muted);padding-b
       <div class="org"><h3>Voltta Energy</h3><span>eMobility e Energy · remoto</span></div>
       <ul class="roles">
         <li><span class="r">Analista de QA Júnior</span><span class="d">dez/2025 – hoje</span></li>
-        <li><span class="r">Estagiário de QA</span><span class="d">dez/2024 – nov/2025</span></li>
+        <li><span class="r">Estagiário de QA</span><span class="d">dez/2024 – dez/2025</span></li>
       </ul>
       <ul class="bul">
-        <li>Automatizo testes E2E web e mobile com Playwright e Robot Framework (Python), Appium (Java), Cypress (JS) e Maestro (YAML).</li>
+        <li>Automatizo testes E2E web e mobile com Playwright e Robot Framework (Python), Appium (Java) e Maestro (YAML).</li>
         <li><button class="bugword" type="button" id="typo" aria-label="Intregei">Intregei</button> o regressivo ao CI/CD. Ele caiu de dias para no máximo 1 hora e roda a cada nova demanda, validando fluxos do portal, geração de PDF e retorno das APIs.</li>
         <li>Testo E2E os fluxos de recarga que passam por Kafka e Azure Service Bus. O emulador de carregador OCPP fica comigo.</li>
         <li>Testo API com Postman e Swagger e valido dados via SQL.</li>
         <li>Escrevo os critérios de aceite em BDD/ATDD, porque o time não tem PO. Uso Qase e Azure DevOps e treino os QAs novos.</li>
         <li>Uso IA (Claude e ChatGPT) para cenários de teste, manutenção da suíte, queries SQL, bugs e incidentes, análise de logs e revisão de código.</li>
+        <li>Evoluí o emulador de carregadores OCPP (Python/WebSocket) e com ele rodo testes de carga com até 1.000 carregadores simultâneos.</li>
+        <li>Sou o responsável pelo QA do chatbot com IA do app: cenários de usuário, fluidez da conversa e perda de contexto nos fluxos de reset de senha, estornos, comandos ao carregador e leitura de QR Code, até a publicação nas lojas e o acompanhamento em produção.</li>
       </ul>
     </div>
     <aside class="margin" aria-label="Bug reports do CT-01"></aside>
@@ -321,10 +324,10 @@ footer.page{text-align:center;font:12px var(--mono);color:var(--muted);padding-b
         <li><b>SLA</b> 5 dias para bug</li>
       </ul>
       <ol class="pipe" aria-label="Fluxo dos dados">
-        <li><span class="n">01</span><b>Azure Boards</b><small>origem dos cards</small></li>
-        <li><span class="n">02</span><b>Python</b><small>no GitHub Actions</small></li>
-        <li class="b3"><button type="button" id="visual" aria-label="Etapa 03: PostgreSQL, no Neon"><span class="n">03</span><b>PostgreSQL</b><small>no Neon</small></button></li>
-        <li><span class="n">04</span><b>Grafana</b><small>painel e SLA</small></li>
+        <li><span class="n">01</span><b>Azure Boards</b><span class="sr"> — </span><small>origem dos cards</small></li>
+        <li><span class="n">02</span><b>Python</b><span class="sr"> — </span><small>no GitHub Actions</small></li>
+        <li class="b3"><button type="button" id="visual" aria-label="Etapa 03: PostgreSQL, no Neon"><span class="n">03</span><b>PostgreSQL</b><span class="sr"> — </span><small>no Neon</small></button></li>
+        <li><span class="n">04</span><b>Grafana</b><span class="sr"> — </span><small>painel e SLA</small></li>
       </ol>
       <figure style="margin:0">
         <div class="slot shot">
@@ -360,7 +363,7 @@ footer.page{text-align:center;font:12px var(--mono);color:var(--muted);padding-b
         <div>
           <h4 class="sub" style="margin-top:0">Acadêmica</h4>
           <ul class="rows">
-            <li><span>Pós em Engenharia de Software, ênfase em Qualidade e Testes · Anhanguera</span><span>2026 · em curso</span></li>
+            <li><span>Pós em Engenharia de Software, ênfase em Qualidade e Testes · Anhanguera</span><span>02/2026 – 12/2026 · concluída</span></li>
             <li><span>Análise e Desenvolvimento de Sistemas · Anhanguera</span><span>2022–2025</span></li>
           </ul>
         </div>
